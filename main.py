@@ -6,7 +6,7 @@ import joblib
 from fastapi.templating import Jinja2Templates
 
 #import the mode
-model = joblib.load('model/iris_model.pkl')
+model = joblib.load('iris_model.pkl')
 templates = Jinja2Templates(directory="templates")
 
 
